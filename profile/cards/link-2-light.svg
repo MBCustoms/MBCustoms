@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="92" viewBox="0 0 294 92">
+<style>@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAATIABAAAAAACUQAAARuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAbBEICoZQhSwLHgABNgIkAzgEIAWEKAcgDAcbbAfInoNx41ziErRWim1N3gSHEDIlgmitrJ7do90PIDlERXwqxDKsUAEJFR+HLDyxSjzB/ZCn/wa5dMp0H001QElaB/sETgBuoE88LYb7H4AW9v8cM93f+vk88vmeb6iz6KDoAhro/DiqRIrOik6vRQ8ETmNt7AAr8qkPUKANkORCEioqQk1NaGgTAoW+ikXMd9W0QLwcWq0gUBgPEzmyP2cPPpaBVMSqpmoOJP4wzStWij0sSUE8giAHUFdWbwARylMz4m/KLp2MbAJYeGCsA12MBEg0AFLv31wwF8AjWGxcNvT/EdnfGDsQIi6+fQ7S8PQCA8UIoS6hq0gMFXnAHxgbAezci1MRaUJX0TIhRUeAQIKoxFfiCakJgIQMXUUJdBWtCXSWLkqyWAuPoDDWGONa0kYFkKM/gjtkh6222WyjDQXYQ6z8vQ6gPegLtMMvYirQE+g60yjNFoYECRmX7FfPa59XpHRunzsuMzmpUq7etqvbhj0D2pOiizj61GMp60js2vZYBwaWKKKdIt+4+EkoZeWSx0aXbRGTUosxRx6tWfKwa7cHxeJ7HLlfxpRWlRLLlYrM1qVyKiLzt0ulwZVTuTapozOxLRE2nnyyn0DOewqOPNrJVK4SREUIVpBKkzbdLpPuxqxLE9uqgjvx5XFWJ24+VxQnLzhydkLr48dw5FFxY3tUmUzjkodZ8qPdiy/F0cvVW3fRkQtzX82r+LJzSDXz10rnl3kvtv1X56MTxiaETGEiQBOuBF/cmJixyH/fD3h+eyZAdGMlyfZvGdjMNjvqq2yBgsgZ26hX4WBewMbua2kvcsi80nwIMVxAV6IXYNUr6gTs6L0RW1zpbMIDnQxFGLfokENoNzRuukocJDrdOEpof0Wtwi+8Onwo7nLJ1NU/N/6CMXUHiRj6bcuxCX0k4lBY+rDltgn9j9LeZ7pgWY6eNxlvosstt2Db8ECwkDOys7artsNH9QvZYushg+Ew2g35dWtTqMOGUWi6VK7N43JunHQV7SlNFRU1RBMuavPVxdoo022xSL2bV9o7riKpJ7mtprLe1+4DWYMcN5rsoros2xH9IQstSo4fDfIT/LVlnLV87a2csrWQhotFVbuO7oYxsByksVmqfZNAmphfSZ929qeVf6tn2Wd4/WD/Znb6F/d+/7K2hKkj6guqEgg+ry41R/D/e86ACF6ofWpClw4YIFAHLZyN6vY+tS99T03Aewi0dwHqrkF1z7NlEkonIRN5A/fgU0kPo52hJ+1domemGhzOx+kVvbXRqkZS5QRtBgMqmO7QAVP8tR0lYgUWDceoNBaOEkSq5eURNA6tnVeQX8BYVbzGwoyGC2KMUYvFYCnnI9r4BGMEI0/l0FHR0dLmC8eqCsa6HzTp/DCPghu9QstRuTmNdqxBk4x+geAuSk1o52hpgbeHvewNRqeREC9yrd1mHCIBrNGzQhIBY2nlQWOg1NT8gqOvNw5BhcSiqU+YVv32oFQUj7fWVjogpN+KaM1bfgYA) format('woff2')}
+text{font-family:JB,monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+.pop,.flip,.drop,.grow,.glow,.scan{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite backwards}
+.flip{animation-name:flip}.drop{animation-name:drop}.grow{animation-name:grow;transform-origin:top}
+.glow{animation-name:glow}.scan{animation-name:scan}
+@keyframes pop{0%,96%,100%{opacity:0;transform:scale(.45)}2%,93%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,96%,100%{opacity:0;transform:scaleX(0)}4%,93%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,96%,100%{opacity:0;transform:translateY(-18px)}3%,93%{opacity:1;transform:translateY(0)}}
+@keyframes grow{0%,96%,100%{transform:scaleY(0)}4%,92%{transform:scaleY(1)}}
+@keyframes glow{0%,96%,100%{opacity:0}2%,93%{opacity:1}9%{filter:brightness(1)}12%{filter:brightness(1.85)}16%{filter:brightness(1)}}
+@keyframes scan{0%,96%,100%{opacity:0}2%,93%{opacity:1}}
+}</style>
+<rect x="1" y="1" width="292" height="90" rx="18" fill="#F5F8FE" stroke="#CFDBEE"/>
+<g class="flip" style="animation-delay:0ms"><g transform="translate(22 27) scale(1.5833333333333333)"><path fill="none" stroke="#194984" stroke-width="1.8" stroke-linejoin="round" d="M3 6l9-4 9 4v12l-9 4-9-4z M3 6l9 5 9-5m-9 5v11"/></g></g><text x="74" y="54" font-size="21" fill="#0B1932" text-anchor="start" font-weight="400">TurkishMods</text><g transform="translate(254 14) scale(0.875)"><path fill="none" stroke="#194984" stroke-width="1.8" stroke-linejoin="round" d="M5 19L19 5M6 5h13v13"/></g>
+</svg>

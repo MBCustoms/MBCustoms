@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="84" viewBox="0 0 1280 84">
+<style>@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAARsABAAAAAACHgAAAQSAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAXBEICoVohHELGAABNgIkAywEIAWEKAcgDAcb1wbILgrshmNDJIgEDEdVw7Y9Cxw/gvhx/z97Lh7ALzcCUZUJqm6sVEiIRFbT/7iZH87hrqrEBTzvBTgxJ+LkcaQyi9rbVaduqlOHuVMdwm6PqMTEDSG5wRD1P0As7Ep5n7ic/mgLjSmaZRz9nNYaQJOjsYAC6/JJUVvbIPnGZWFkAVjAmMLw6qB2+kgESgFJErJCXpEQKNZqDWTi5PZ+qJaF//+DQLGerFDw6KKdM3oB5kGXxdm0NH7JkQ77pcCMcHSsFowoSBSxvMNfPH08gMfm0jN//r0n8yf6dwJy4X8i9UxfoVOFEAol1ELRHbp3S0pHsG3XTA6pEGqVywgpKgECCSIXv4inSEsBEjKoVSZQq9xUoFyhJG8uRVyGSv//P3lAe4e74LzTTjhWoIEQnZevACWgHijFd6JfSj+Dm5D+/8dj3N6grKi9GZtXXb5swOJaPFdy5Hywz94XF6cMG3/I/suY1x3++DHU96lh2AB2fmGHB9g3xZa9Hn9vXOoDpbVGXc2tGJh+2MCSRUjLQZBMcZRl9xnWGVuIXQwQlh41I1eiZOH+pggoruPSAHM7fqrjjLL+Sg1m2cD4dtxOZ6z4sIQSObB2BStTsbmYEhtwC8VpXyyx4/ATZH/DjxTYJ/1fT0mRzKwssUqSbNpi3LKFkSSGlURmCwwqqt8cpKbFgxI1lQjWKxuT6LKd3psh+g9ziPlLh256c+iyvUlwFckbw+RU9KBITkZxuV4Jc4cUZ/u9kVec76CaxSft7V0rGwVe5FhBjKz8ARZci+2mv9EXvysd5Rv2aglwFdZvCJFT4n6JnKRcfcZtUtovklM/QJ6kH7H7uYc09Yzbzz6HzT1T6VVEdKRjtGM4kZuyqGv4KyR5lRuDFYX8UktQiuS4BQ5XYLmBeHq7EVtSNn9qc/ts74x1MNFZOW4n/cJm9V02rpsoNeMrSxfPbOlKDCUgNaOvp8VxcvbkmdyZT7OfsPTxWXAdMh1dTxw1GSdKrD8KqacK5BUvVQ0L/7fH81AukAZnU9vpn1MVI39XZzLfwasXF08DXr189uMn/9+ShjNfIS+B4M8paSkw/FvRBMJiS8rsqAv2azsr+/NiIvykAPBOoMQpCl0nP00oI4EFh8mIbBHu81HqCH3dcyTlrjoyhitWZrEjp9mgPa83b15QqisFc9p6sEJb/G0rYZhPlTejoIVuRk6aokNcTFpJ3pC4tKQUXas4nUQzI61gTgdVgcrTHRxkNWBKu5cQ5BUUEIg7h9dKwk8H9rJJ2i5nhjZAJkRPolCmKtpMOwC2Fd7vBgj9JSBezFT7dNOoMuIUOoKoRJei0jrx9inn6YrmcHx8ktLwdSWzvBSqPN8CjfqOnnIoY/n2Py4IhMzb7v+2lR8DAA==) format('woff2')}
+text{font-family:JB,monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+.pop,.flip,.drop,.grow,.glow,.scan{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite backwards}
+.flip{animation-name:flip}.drop{animation-name:drop}.grow{animation-name:grow;transform-origin:top}
+.glow{animation-name:glow}.scan{animation-name:scan}
+@keyframes pop{0%,96%,100%{opacity:0;transform:scale(.45)}2%,93%{opacity:1;transform:scale(1)}}
+@keyframes flip{0%,96%,100%{opacity:0;transform:scaleX(0)}4%,93%{opacity:1;transform:scaleX(1)}}
+@keyframes drop{0%,96%,100%{opacity:0;transform:translateY(-18px)}3%,93%{opacity:1;transform:translateY(0)}}
+@keyframes grow{0%,96%,100%{transform:scaleY(0)}4%,92%{transform:scaleY(1)}}
+@keyframes glow{0%,96%,100%{opacity:0}2%,93%{opacity:1}9%{filter:brightness(1)}12%{filter:brightness(1.85)}16%{filter:brightness(1)}}
+@keyframes scan{0%,96%,100%{opacity:0}2%,93%{opacity:1}}
+}</style>
+<rect x="1" y="1" width="1278" height="82" rx="18" fill="#F5F8FE" stroke="#CFDBEE"/>
+<g class="pop" style="animation-delay:0ms"><rect x="34" y="30" width="10" height="10" rx="3" fill="#739FD7" stroke="none"/></g><g class="pop" style="animation-delay:80ms"><rect x="47" y="30" width="10" height="10" rx="3" fill="#092958" stroke="none"/></g><g class="pop" style="animation-delay:160ms"><rect x="34" y="43" width="10" height="10" rx="3" fill="#194984" stroke="none"/></g><g class="pop" style="animation-delay:240ms"><rect x="47" y="43" width="10" height="10" rx="3" fill="#B6CFED" stroke="none"/></g><text x="73" y="51" font-size="27" fill="#0B1932" text-anchor="start" font-weight="700">Projects</text>
+</svg>
