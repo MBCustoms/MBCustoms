@@ -101,7 +101,7 @@ async function save(id, w, h, body, usesData = false) {
   if (usesData && sample) body += txt(w - 32, 49, 'Sample data', 18, muted, 'end')
   const chars = [
     ...new Set(
-      [...body.matchAll(/<text [^>]+>(.*?)<\/text>/g)]
+      [...body.matchAll(/<(?:text [^>]+|title)>(.*?)<\/(?:text|title)>/g)]
         .map((m) =>
           m[1]
             .replaceAll('&gt;', '>')
@@ -220,11 +220,33 @@ const paths = {
   'C#': 'M12 4H4v16h8 M16 7l-2 10m7-10-2 10m-7-7h11m-12 4h11',
   PowerShell: 'M2 4h20l-3 16H1z M7 8l4 4-6 4m7 0h4',
   Email: 'M2 5h20v14H2z M2 6l10 8 10-8',
-  TurkishMods: 'M3 6l9-4 9 4v12l-9 4-9-4z M3 6l9 5 9-5m-9 5v11',
-  'Heavy Vehicles Turkey': 'M1 6h13v11H7m-4 0H1V6m13 4h5l4 5v2h-2m-4 0h-3 M3 16h4v4H3zm14 0h4v4h-4z',
   arrow: 'M5 19L19 5M6 5h13v13',
   repo: 'M4 19V3h16v18H4v-5h16M8 7h7',
 }
+// TurkishMods header and its white variant from HVT's partner list.
+// HVT supplies separate emblems for light and dark backgrounds.
+async function brandImage(name, x, y, width, height) {
+  const png = await readFile(file(`logos/${name}-${theme}.png`))
+  return `<image x="${x}" y="${y}" width="${width}" height="${height}" href="data:image/png;base64,${png.toString('base64')}"/>`
+}
+
+async function linkContent(label) {
+  if (label === 'TurkishMods') {
+    return '<title>TurkishMods</title>' + anim(await brandImage('turkishmods', 47, 14, 196, 64), 0, 'flip')
+  }
+  const hvt = label === 'Heavy Vehicles Turkey'
+  const mark = hvt ? await brandImage('hvt', 14, 25, 56, 42) : logo(label, 22, 27, 38)
+  const lines = wrap(label, 16)
+  return (
+    anim(mark, 0, 'flip') +
+    lines
+      .map((s, j) =>
+        txt(hvt ? 81 : 74, 54 + (j - (lines.length - 1) / 2) * 25, s, lines.length > 1 ? 19 : 21),
+      )
+      .join('')
+  )
+}
+
 function logo(label, x, y, size) {
   const name =
     { 'Node.js': 'Nodedotjs', '.NET': 'Dotnet', 'C++': 'Cplusplus', CSS3: 'Css' }[label] ??
@@ -420,17 +442,7 @@ for (theme of ['light', 'dark']) {
   await save('projects', 1280, 84, title('Projects'))
   for (const [i, p] of cfg.projects.entries()) await save('project-' + i, 630, 310, project(p))
   for (const [i, [label]] of cfg.links.entries()) {
-    const lines = wrap(label, 16)
-    await save(
-      'link-' + i,
-      294,
-      92,
-      anim(logo(label, 22, 27, 38), 0, 'flip') +
-        lines
-          .map((s, j) => txt(74, 54 + (j - (lines.length - 1) / 2) * 25, s, lines.length > 1 ? 19 : 21))
-          .join('') +
-        logo('arrow', 254, 14, 21),
-    )
+    await save('link-' + i, 294, 92, (await linkContent(label)) + logo('arrow', 254, 14, 21))
   }
   await save('footer', 1280, 108, footer())
 }
